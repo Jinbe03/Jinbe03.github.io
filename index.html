@@ -14,7 +14,7 @@
   <link rel="icon" type="image/jpeg" href="assets/art/jockey-logo.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="mode-title" data-view="profile" data-scene="station" data-lang="en">
+<body data-view="profile" data-scene="station" data-lang="en">
 
   <!-- SVG Filters for organic Sumi-e ink edges -->
   <svg class="svg-defs" aria-hidden="true" focusable="false">
@@ -29,7 +29,7 @@
   <!-- =========================================================
        FIRST-ENTRY KINETIC MOTION GRAPHICS INTRO (1.5s AUTO)
        ========================================================= -->
-  <div id="intro-opener" class="intro-opener" aria-hidden="true">
+  <div id="intro-opener" class="intro-opener done" aria-hidden="true">
     <div class="intro-curtain intro-curtain-left"></div>
     <div class="intro-curtain intro-curtain-right"></div>
     <div class="intro-star-burst">
@@ -303,7 +303,7 @@
   <!-- =========================================================
        MAIN INTERACTIVE STATION INTERFACE (CURVED P5 MENU + 6 SKINS)
        ========================================================= -->
-  <main id="app-shell" class="app-shell" aria-hidden="true">
+  <main id="app-shell" class="app-shell" aria-hidden="false">
     <div class="shell-main-grid">
 
       <!-- LEFT: CURVED SCULPTURAL PERSONA 5 PAUSE MENU -->
@@ -420,8 +420,8 @@
                 <span data-i18n="title_role">SOFTWARE ENGINEER</span> &middot; PYTHON &middot; BACKEND
               </div>
               <p class="status-bio" data-i18n-html="profile_bio">
-                Final-year Computer Engineering student at <strong>INACAP</strong> (graduating Dec 2026) based in <strong>Santiago, Chile</strong>.
-                I design reliable backend architectures, automate complex data workflows, optimize SQL at scale, and ship clean full-stack applications built to last.
+                Computer Engineering graduate from <strong>INACAP</strong> (Dec 2026) based in <strong>Santiago, Chile</strong>.
+                I build reliable backend architectures, automate complex Python &amp; SQL data workflows, optimize databases at scale, and ship production full-stack &amp; Shopify B2B software.
               </p>
 
               <div class="status-mini-pills">
@@ -431,11 +431,11 @@
                 </div>
                 <div class="mini-pill">
                   <span class="mono" data-i18n="stat2_lbl">LANGUAGES</span>
-                  <strong data-i18n="stat2_val">ES (Native) / EN (B1)</strong>
+                  <strong data-i18n="stat2_val">ES (Native) / EN (Fluent)</strong>
                 </div>
                 <div class="mini-pill">
                   <span class="mono" data-i18n="stat3_lbl">WORK MODE</span>
-                  <strong data-i18n="stat3_val">100% Remote</strong>
+                  <strong data-i18n="stat3_val">Remote / Hybrid · Global</strong>
                 </div>
               </div>
 
@@ -528,8 +528,8 @@
           <div class="compendium-wrap">
             <div class="deck-tabs" role="tablist" aria-label="Project Selector">
               <span class="deck-caption mono" data-i18n="code_proj">STOP 03 // BUILD DECK</span>
-              <button class="deck-tab active" type="button" data-proj="0">01 &middot; PHANTOMSW</button>
-              <button class="deck-tab" type="button" data-proj="1" data-i18n="tab_p1">02 &middot; SALON 24/7 APP</button>
+              <button class="deck-tab active" type="button" data-proj="0">01 &middot; PHANTOMSW SAAS</button>
+              <button class="deck-tab" type="button" data-proj="1" data-i18n="tab_p1">02 &middot; BLUEOCEAN SHOPIFY</button>
               <button class="deck-tab" type="button" data-proj="2" data-i18n="tab_p2">03 &middot; FINANCIAL ENGINE</button>
               <button class="deck-tab" type="button" data-proj="3" data-i18n="tab_p3">04 &middot; LIFE HARMONY AI</button>
               <button class="deck-tab" type="button" data-proj="4" data-i18n="tab_p4">05 &middot; ALGORITHMS</button>
@@ -554,35 +554,36 @@
                 <span class="slot-pill">Python</span>
                 <span class="slot-pill">Django</span>
                 <span class="slot-pill">Node.js</span>
-                <span class="slot-pill">REST APIs</span>
+                <span class="slot-pill">GraphQL &amp; REST</span>
                 <span class="slot-pill">PostgreSQL</span>
+                <span class="slot-pill">Prisma / SQLite</span>
                 <span class="slot-pill">SQL Optimization</span>
                 <span class="slot-pill">Firebase / Firestore</span>
-                <span class="slot-pill">ETL Pipelines</span>
+                <span class="slot-pill">ETL Automation</span>
               </div>
             </div>
 
             <div class="slot-ribbon slot-2">
               <div class="slot-cat" data-i18n="sk2">FRONTEND &amp; MOBILE</div>
               <div class="slot-pills">
+                <span class="slot-pill">TypeScript</span>
                 <span class="slot-pill">JavaScript (ES6+)</span>
-                <span class="slot-pill">React</span>
-                <span class="slot-pill">HTML5 &amp; CSS3</span>
+                <span class="slot-pill">React / Router 7</span>
+                <span class="slot-pill">Shopify Apps</span>
                 <span class="slot-pill">Tailwind CSS</span>
-                <span class="slot-pill">Dart</span>
-                <span class="slot-pill">Flutter</span>
+                <span class="slot-pill">Dart / Flutter</span>
               </div>
             </div>
 
             <div class="slot-ribbon slot-3">
               <div class="slot-cat" data-i18n="sk3">CLOUD &amp; DEVOPS</div>
               <div class="slot-pills">
-                <span class="slot-pill">AWS / Azure</span>
+                <span class="slot-pill">Linux (Fedora)</span>
                 <span class="slot-pill">Docker</span>
                 <span class="slot-pill">Jenkins (CI/CD)</span>
                 <span class="slot-pill">Git &amp; GitHub</span>
-                <span class="slot-pill">App Security</span>
-                <span class="slot-pill">Agile (Scrum)</span>
+                <span class="slot-pill">AWS / Azure</span>
+                <span class="slot-pill">Vercel / Render</span>
               </div>
             </div>
           </div>
@@ -599,7 +600,7 @@
                 <h2 data-i18n="edu_degree">B.S. in Computer Engineering</h2>
                 <p class="mono">Ingenier&iacute;a en Inform&aacute;tica &middot; + Python (Santander Open Academy, 2026)</p>
               </div>
-              <span class="edu-grad-badge mono" data-i18n="edu_date">EXPECTED DEC 2026</span>
+              <span class="edu-grad-badge mono" data-i18n="edu_date">GRADUATED DEC 2026</span>
             </div>
 
             <p class="tarot-hint mono" data-i18n="certs_caption">CLICK ANY ARCANA CARD TO INSPECT THE OFFICIAL PDF INSIDE THIS PAGE</p>

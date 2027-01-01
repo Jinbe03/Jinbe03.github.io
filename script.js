@@ -48,7 +48,7 @@
     en: {
       hud_resume_en: 'RESUME (EN)', hud_resume_es: 'CV (ES)', hud_title: 'TITLE',
       title_eyebrow: 'PORTFOLIO // SANTIAGO EXPRESS',
-      title_status: 'OPEN TO REMOTE JR / TRAINEE ROLES',
+      title_status: 'OPEN TO REMOTE / HYBRID JR ROLES · CHILE & GLOBAL',
       title_role: 'SOFTWARE ENGINEER',
       title_huawei: 'AUTOMATION & CLOUD',
       title_board: 'BOARD THE STATION',
@@ -61,18 +61,18 @@
       },
       radar: ['BACKEND', 'SQL', 'AUTOMATION', 'CLOUD', 'FULL-STACK'],
       mission_cleared: 'MISSION CLEARED',
-      tab_p1: '02 · SALON 24/7 APP', tab_p2: '03 · FINANCIAL ENGINE', tab_p3: '04 · LIFE HARMONY AI', tab_p4: '05 · ALGORITHMS',
+      tab_p1: '02 · BLUEOCEAN SHOPIFY', tab_p2: '03 · FINANCIAL ENGINE', tab_p3: '04 · LIFE HARMONY AI', tab_p4: '05 · ALGORITHMS',
       deck: [
         {
-          role: '01 // PRODUCTION DEPLOY', title: 'PHANTOMSW — MULTI-VERTICAL SAAS',
-          copy: 'Production web platform built in a <strong>React, Vite &amp; Serverless Functions</strong> architecture featuring <strong>Flow.cl</strong> live payments, automatic IP currency detection (CLP/USD), automated PDF receipts, and transactional emails with attachments.',
-          chips: ['REACT', 'VITE', 'NODE SERVERLESS', 'FLOW.CL', 'PDF & EMAIL'],
+          role: '01 // PRODUCTION DEPLOY', title: 'PHANTOMSW — 24/7 BOOKING & SAAS',
+          copy: 'Production web &amp; 24/7 booking SaaS platform built with <strong>React, Vite, Node Serverless &amp; Firebase/Firestore</strong>. Features <strong>Flow.cl</strong> live payments, automatic IP currency detection (CLP/USD), PDF receipts, real-time cash-flow dashboard, and granular security rules.',
+          chips: ['REACT', 'VITE', 'NODE SERVERLESS', 'FIREBASE', 'FLOW.CL'],
           link: 'https://phantomsw.vercel.app/', linkLabel: 'OPEN LIVE SITE ↗'
         },
         {
-          role: '02 // PRODUCTION WEB APP', title: 'SALON & BARBERSHOP 24/7 BOOKING',
-          copy: 'Deployed booking &amp; management web app for salons and service businesses with <strong>24/7 online scheduling</strong>, real-time admin dashboard, cash-flow tracking, and <strong>Firebase / Firestore</strong> authentication &amp; security rules.',
-          chips: ['REACT', 'FIREBASE AUTH', 'FIRESTORE RULES', 'ADMIN DASHBOARD', '24/7 BOOKING']
+          role: '02 // EMBEDDED SHOPIFY APP', title: 'BLUEOCEAN B2B ORDER IMPORTER',
+          copy: 'Embedded Shopify B2B app built with <strong>React Router 7, TypeScript, Prisma &amp; Shopify Admin GraphQL API</strong>. Parses messy wholesale <strong>Excel, CSV &amp; email orders</strong>, runs 4-tier SKU/Barcode/Fuzzy catalog matching with stock checks, and creates live <strong>Shopify Draft Orders</strong> in one click.',
+          chips: ['TYPESCRIPT', 'REACT ROUTER 7', 'SHOPIFY GRAPHQL', 'PRISMA', 'SHEETJS']
         },
         {
           role: '03 // TECH LEAD', title: 'MULTINATIONAL FINANCIAL ENGINE',
@@ -104,15 +104,15 @@
       sub_projects: 'INSIDE EXPRESS CAR', sub_skills: 'NIGHT SKYLINE VIEW',
       sub_education: 'VERIFIABLE PDFS', sub_contact: 'DIRECT MESSAGE',
       code_profile: 'STOP 01 // ENGINEER DOSSIER',
-      profile_bio: 'Final-year Computer Engineering student at <strong>INACAP</strong> (graduating Dec 2026) based in <strong>Santiago, Chile</strong>. I design reliable backend architectures, automate complex data workflows, optimize SQL at scale, and ship clean full-stack applications built to last.',
+      profile_bio: 'Computer Engineering graduate from <strong>INACAP</strong> (Dec 2026) based in <strong>Santiago, Chile</strong>. I design reliable backend architectures, automate complex Python &amp; SQL data workflows, optimize databases at scale, and ship production full-stack &amp; Shopify B2B software.',
       stat1_lbl: 'CORE FOCUS', stat1_val: 'Backend & Automation', stat1_note: 'Python · SQL · APIs',
-      stat2_lbl: 'LANGUAGES', stat2_val: 'ES (Native) / EN (B1)', stat2_note: 'Technical & Conversational',
-      stat3_lbl: 'WORK MODE', stat3_val: '100% Remote',
+      stat2_lbl: 'LANGUAGES', stat2_val: 'ES (Native) / EN (Fluent)', stat2_note: 'Professional Working Proficiency',
+      stat3_lbl: 'WORK MODE', stat3_val: 'Remote / Hybrid · Global',
       btn_board_exp: 'BOARD EXPERIENCE CAR →', btn_view_resume: 'VIEW RESUME PDF',
       code_exp: 'STOP 02 // EXPRESS CAR 01', hdr_exp: 'EXPERIENCE', exp_kicker: 'ENTERPRISE INTERNSHIP',
       exp_date: 'JAN 2026 – MAY 2026', exp_m1: '~90% AUTO', exp_m2: 'CHURN DATA', exp_m3: '-35% TIME',
       exp_b1: 'Built internal automation applications in <strong>Python and SQL</strong> to generate business reports and analytical insights, compressing workflows that previously took <strong>weeks of manual effort</strong> (saving ~15 hrs/week).',
-      exp_b2: 'Contributed to data processing and exploratory analysis for <strong>customer churn</strong> initiatives, cleaning and transforming large-scale datasets into actionable retention metrics.',
+      exp_b2: 'Built automated Python &amp; SQL ETL pipelines for <strong>customer churn</strong> initiatives, collaborating weekly in <strong>English with international engineering leadership</strong> to present findings and milestones.',
       exp_b3: 'Optimized complex SQL queries and relational database models at national scale, <strong>cutting data processing time by 35%</strong> while safeguarding integrity across mission-critical reports.',
       code_proj: 'STOP 03 // EXPRESS CAR 02', hdr_proj: 'SELECTED PROJECTS', btn_repo: 'GITHUB REPO ↗',
       btn_live: 'LIVE SITE ↗', btn_live_app: 'LIVE APP ↗',
@@ -129,7 +129,7 @@
       code_skills: 'STOP 04 // NIGHT SKYLINE LOADOUT', hdr_skills: 'TECHNICAL SKILLS',
       sk1: 'Backend & Data', sk2: 'Frontend & Mobile', sk3: 'Cloud & DevOps',
       code_edu: 'STOP 05 // ARCHIVE CREDENTIALS', hdr_edu: 'EDUCATION & CERTIFICATIONS',
-      edu_kicker: 'DEGREE', edu_degree: 'B.S. in Computer Engineering', edu_date: 'EXPECTED DEC 2026',
+      edu_kicker: 'DEGREE', edu_degree: 'B.S. in Computer Engineering', edu_date: 'GRADUATED DEC 2026',
       certs_caption: 'CLICK ANY CREDENTIAL TO INSPECT PDF RIGHT INSIDE THIS PAGE',
       c1_t: 'Cloud Architecture', c2_t: 'Full-Stack Developer', c3_t: 'Database Design & Mgmt', c4_t: 'Agile Systems Design', c5_t: 'App Development (OOP)', c6_t: 'Systems & OS Support',
       btn_view_pdf: 'VIEW PDF',
@@ -164,16 +164,16 @@
           'I also optimized national-scale SQL queries and relational models, cutting processing times by 35% while supporting customer churn analytics.'
         ],
         projects: [
-          'Five featured builds: PhantomSW & my deployed 24/7 Salon booking platform, plus a multinational tax engine, Life Harmony (AI), and my Python algorithms suite.',
-          'Scroll through the dossier cards or click LIVE SITE on PhantomSW to see it running in production.'
+          'Five featured builds: PhantomSW 24/7 SaaS, my new BlueOcean B2B Shopify Order Importer app, a multinational tax engine, Life Harmony (AI), and my Python algorithms suite.',
+          'Click through the build tabs or open LIVE SITE on PhantomSW to see production software in action.'
         ],
         skills: [
-          'My primary loadout centers on Python, Django, Node.js, PostgreSQL, and Firebase — backed by Docker, Jenkins CI/CD, and cloud fundamentals.',
+          'My primary loadout centers on Python, Django, TypeScript, React, Node.js, GraphQL, PostgreSQL, and Firebase — backed by Docker, Jenkins CI/CD, and Linux.',
           'I prefer building reliable architectures and writing clean code over chasing hype.'
         ],
         education: [
-          'Finishing my Computer Engineering degree at INACAP this December 2026 — click any certificate card above to inspect the official PDF inside this page.',
-          'You can also open my English or Spanish Resume anytime from the top HUD bar without leaving the site.'
+          'Graduated in Computer Engineering from INACAP (December 2026) — click any certificate card above to inspect the official PDF inside this page.',
+          'You can also open my updated English or Spanish Resume anytime from the top HUD bar without leaving the site.'
         ],
         contact: [
           'Final stop! Looking for a remote Junior / Trainee Software Engineer? Hit COPY EMAIL or shoot me a message on LinkedIn.',
@@ -184,7 +184,7 @@
     es: {
       hud_resume_en: 'CV (EN)', hud_resume_es: 'CV (ES)', hud_title: 'INICIO',
       title_eyebrow: 'PORTAFOLIO // SANTIAGO EXPRESS',
-      title_status: 'DISPONIBLE PARA ROLES JR / TRAINEE 100% REMOTOS',
+      title_status: 'DISPONIBLE PARA ROLES JR / TRAINEE · REMOTO, HÍBRIDO Y GLOBAL',
       title_role: 'INGENIERO DE SOFTWARE',
       title_huawei: 'AUTOMATIZACIÓN Y CLOUD',
       title_board: 'ENTRAR A LA ESTACIÓN',
@@ -197,18 +197,18 @@
       },
       radar: ['BACKEND', 'SQL', 'AUTOMATIZACIÓN', 'CLOUD', 'FULL-STACK'],
       mission_cleared: 'MISIÓN COMPLETADA',
-      tab_p1: '02 · APP PELUQUERÍA 24/7', tab_p2: '03 · MOTOR TRIBUTARIO', tab_p3: '04 · LIFE HARMONY IA', tab_p4: '05 · ALGORITMOS',
+      tab_p1: '02 · BLUEOCEAN SHOPIFY', tab_p2: '03 · MOTOR TRIBUTARIO', tab_p3: '04 · LIFE HARMONY IA', tab_p4: '05 · ALGORITMOS',
       deck: [
         {
-          role: '01 // DESPLEGADO EN PRODUCCIÓN', title: 'PHANTOMSW — PLATAFORMA SAAS',
-          copy: 'Plataforma web en producción construida con <strong>React, Vite y Serverless Functions</strong> con pagos reales vía <strong>Flow.cl</strong>, detección automática de divisa por IP (CLP/USD), comprobantes PDF automáticos y correos transaccionales con adjuntos.',
-          chips: ['REACT', 'VITE', 'NODE SERVERLESS', 'FLOW.CL', 'PDF Y CORREOS'],
+          role: '01 // DESPLEGADO EN PRODUCCIÓN', title: 'PHANTOMSW — SAAS Y RESERVAS 24/7',
+          copy: 'Plataforma web y SaaS de reservas 24/7 en producción con <strong>React, Vite, Node Serverless y Firebase/Firestore</strong>. Incluye pagos reales vía <strong>Flow.cl</strong>, detección de divisa por IP (CLP/USD), comprobantes PDF, panel de caja en tiempo real y reglas de seguridad.',
+          chips: ['REACT', 'VITE', 'NODE SERVERLESS', 'FIREBASE', 'FLOW.CL'],
           link: 'https://phantomsw.vercel.app/', linkLabel: 'ABRIR SITIO EN VIVO ↗'
         },
         {
-          role: '02 // APP EN PRODUCCIÓN', title: 'RESERVAS 24/7 PARA PELUQUERÍAS',
-          copy: 'Aplicación web desplegada para salones y negocios de servicios con <strong>agenda online 24/7</strong>, panel administrativo en tiempo real, control de caja y autenticación + reglas de seguridad en <strong>Firebase / Firestore</strong>.',
-          chips: ['REACT', 'FIREBASE AUTH', 'FIRESTORE RULES', 'PANEL ADMIN', 'AGENDA 24/7']
+          role: '02 // APP EMBEBIDA SHOPIFY', title: 'BLUEOCEAN B2B ORDER IMPORTER',
+          copy: 'App B2B embebida para Shopify construida con <strong>React Router 7, TypeScript, Prisma y Shopify Admin GraphQL API</strong>. Procesa pedidos mayoristas en <strong>Excel, CSV o texto de correos</strong>, hace matching inteligente de catálogo en 4 niveles y crea <strong>Draft Orders</strong> reales en un clic.',
+          chips: ['TYPESCRIPT', 'REACT ROUTER 7', 'SHOPIFY GRAPHQL', 'PRISMA', 'SHEETJS']
         },
         {
           role: '03 // LÍDER TÉCNICO', title: 'MOTOR FINANCIERO MULTINACIONAL',
@@ -240,15 +240,15 @@
       sub_projects: 'ADENTRO DEL VAGÓN', sub_skills: 'VISTA NOCTURNA',
       sub_education: 'PDFS VERIFICABLES', sub_contact: 'MENSAJE DIRECTO',
       code_profile: 'PARADA 01 // PERFIL INGENIERO',
-      profile_bio: 'Estudiante de último año de Ingeniería en Informática en <strong>INACAP</strong> (titulación Dic. 2026), basado en <strong>Santiago, Chile</strong>. Diseño arquitecturas backend confiables, automatizo procesos de datos, optimizo SQL a escala y construyo software full-stack limpio y mantenible.',
+      profile_bio: 'Ingeniero en Informática titulado en <strong>INACAP</strong> (Dic. 2026), basado en <strong>Santiago, Chile</strong>. Diseño arquitecturas backend confiables, automatizo procesos de datos con Python y SQL, optimizo bases de datos a escala y construyo software full-stack y apps B2B de Shopify en producción.',
       stat1_lbl: 'FOCO PRINCIPAL', stat1_val: 'Backend y Automatización', stat1_note: 'Python · SQL · APIs',
-      stat2_lbl: 'IDIOMAS', stat2_val: 'ES (Nativo) / EN (B1)', stat2_note: 'Técnico y Conversacional',
-      stat3_lbl: 'MODALIDAD', stat3_val: '100% Remoto',
+      stat2_lbl: 'IDIOMAS', stat2_val: 'ES (Nativo) / EN (Fluido)', stat2_note: 'Entornos Técnicos Internacionales',
+      stat3_lbl: 'MODALIDAD', stat3_val: 'Remoto / Híbrido · Global',
       btn_board_exp: 'IR A EXPERIENCIA →', btn_view_resume: 'VER CV EN PDF',
       code_exp: 'PARADA 02 // VAGÓN EXPRESO 01', hdr_exp: 'EXPERIENCIA', exp_kicker: 'PRÁCTICA PROFESIONAL',
       exp_date: 'ENE 2026 – MAY 2026', exp_m1: '~90% AUTO', exp_m2: 'DATOS CHURN', exp_m3: '-35% TIEMPO',
       exp_b1: 'Desarrollé aplicaciones internas de automatización en <strong>Python y SQL</strong> para reportes e insights de negocio, comprimiendo procesos que tomaban <strong>semanas de trabajo manual</strong> (~15 h/semana ahorradas).',
-      exp_b2: 'Participé en el procesamiento y análisis de datos para iniciativas de <strong>churn (fuga de clientes)</strong>, limpiando y transformando grandes volúmenes de datos en métricas accionables.',
+      exp_b2: 'Construí pipelines ETL en Python y SQL para iniciativas de <strong>churn (fuga de clientes)</strong>, presentando avances y hallazgos semanalmente en <strong>inglés ante jefatura técnica internacional</strong>.',
       exp_b3: 'Optimicé consultas SQL complejas y modelos relacionales a escala nacional, <strong>reduciendo el tiempo de procesamiento en un 35%</strong> y asegurando integridad en reportes críticos.',
       code_proj: 'PARADA 03 // VAGÓN EXPRESO 02', hdr_proj: 'PROYECTOS DESTACADOS', btn_repo: 'VER REPO ↗',
       btn_live: 'SITIO EN VIVO ↗', btn_live_app: 'APP EN VIVO ↗',
@@ -265,7 +265,7 @@
       code_skills: 'PARADA 04 // EQUIPAMIENTO TÉCNICO', hdr_skills: 'HABILIDADES TÉCNICAS',
       sk1: 'Backend y Datos', sk2: 'Frontend y Móvil', sk3: 'Cloud y DevOps',
       code_edu: 'PARADA 05 // CREDENCIALES', hdr_edu: 'EDUCACIÓN Y CERTIFICACIONES',
-      edu_kicker: 'CARRERA', edu_degree: 'Ingeniería en Informática', edu_date: 'TITULACIÓN DIC 2026',
+      edu_kicker: 'CARRERA', edu_degree: 'Ingeniería en Informática', edu_date: 'TITULADO DIC 2026',
       certs_caption: 'HAZ CLIC EN CUALQUIER CERTIFICADO PARA VER EL PDF AQUÍ MISMO',
       c1_t: 'Arquitectura Cloud', c2_t: 'Desarrollador Full-Stack', c3_t: 'Diseño y Gestión de BD', c4_t: 'Diseño Ágil de Sistemas', c5_t: 'Desarrollo de Apps', c6_t: 'Soporte Computacional',
       btn_view_pdf: 'VER PDF',
@@ -300,16 +300,16 @@
           'También optimicé consultas SQL a escala nacional reduciendo el tiempo de procesamiento en un 35% y apoyé análisis de fuga de clientes.'
         ],
         projects: [
-          'Cinco proyectos clave: PhantomSW y la app desplegada de peluquerías 24/7, más el motor tributario multinacional, Life Harmony (IA) y mi práctica de algoritmos.',
-          'Haz scroll en las tarjetas o clic en SITIO EN VIVO en PhantomSW para verlo funcionando en producción.'
+          'Cinco proyectos clave: PhantomSW SaaS 24/7, mi nueva app B2B de Shopify (BlueOcean Order Importer), el motor tributario multinacional, Life Harmony (IA) y algoritmos en Python.',
+          'Recorre las pestañas o haz clic en SITIO EN VIVO en PhantomSW para verlo funcionando en producción.'
         ],
         skills: [
-          'Mi stack principal gira en torno a Python, Django, Node.js, PostgreSQL y Firebase — respaldado por Docker, Jenkins CI/CD y Cloud.',
+          'Mi stack principal gira en torno a Python, Django, TypeScript, React, Node.js, GraphQL, PostgreSQL y Firebase — respaldado por Docker, Jenkins CI/CD y Linux.',
           'Prefiero arquitecturas sólidas y código mantenible antes que modas pasajeras.'
         ],
         education: [
-          'Cerrando Ingeniería en Informática en INACAP este diciembre 2026 — haz clic en cualquier certificado para abrir el PDF oficial sin salir de la página.',
-          'También puedes abrir mi CV en inglés o español desde la barra superior cuando quieras.'
+          'Ingeniero en Informática titulado en INACAP (diciembre 2026) — haz clic en cualquier certificado para abrir el PDF oficial sin salir de la página.',
+          'También puedes abrir mi CV actualizado en inglés o español desde la barra superior cuando quieras.'
         ],
         contact: [
           '¡Última parada! Si buscas un desarrollador Jr / Trainee remoto, copia mi correo o escríbeme por LinkedIn.',
@@ -320,7 +320,7 @@
     jp: {
       hud_resume_en: '履歴書 (EN)', hud_resume_es: '履歴書 (ES)', hud_title: 'タイトル',
       title_eyebrow: 'ポートフォリオ // サンティアゴ急行',
-      title_status: 'フルリモート ジュニア開発者 募集中',
+      title_status: 'リモート・海外移住 ジュニア開発者 募集中',
       title_role: 'ソフトウェアエンジニア',
       title_huawei: '自動化・クラウド',
       title_board: 'ホームに入る',
@@ -333,18 +333,18 @@
       },
       radar: ['バックエンド', 'SQL', '自動化', 'クラウド', 'フルスタック'],
       mission_cleared: 'ミッション達成',
-      tab_p1: '02 · サロン24時間予約', tab_p2: '03 · 多国籍税務基盤', tab_p3: '04 · LIFE HARMONY AI', tab_p4: '05 · アルゴリズム',
+      tab_p1: '02 · BLUEOCEAN SHOPIFY', tab_p2: '03 · 多国籍税務基盤', tab_p3: '04 · LIFE HARMONY AI', tab_p4: '05 · アルゴリズム',
       deck: [
         {
-          role: '01 // 本番運用中', title: 'PHANTOMSW — マルチ業種SAAS',
-          copy: '<strong>React・Vite・Serverless Functions</strong>で構築した本番Web基盤。<strong>Flow.cl</strong>決済連携、IP通貨自動切替(CLP/USD)、PDF領収書自動生成、添付付きトランザクションメールを実装。',
-          chips: ['REACT', 'VITE', 'SERVERLESS', 'FLOW.CL', 'PDF自動化'],
+          role: '01 // 本番運用中', title: 'PHANTOMSW — 24時間予約＆SAAS',
+          copy: '<strong>React・Vite・Serverless・Firebase/Firestore</strong>で構築した本番SaaS＆24時間予約基盤。<strong>Flow.cl</strong>決済連携、IP通貨自動切替(CLP/USD)、PDF領収書、リアルタイム管理画面を実装。',
+          chips: ['REACT', 'VITE', 'SERVERLESS', 'FIREBASE', 'FLOW.CL'],
           link: 'https://phantomsw.vercel.app/', linkLabel: '公開サイトを開く ↗'
         },
         {
-          role: '02 // 本番運用中', title: '美容室・サロン24時間予約アプリ',
-          copy: 'サロン・サービス業向けに本番デプロイ済みの予約管理アプリ。<strong>24時間Web予約</strong>、リアルタイム管理画面、収支管理、<strong>Firebase / Firestore</strong>認証＆セキュリティルールを搭載。',
-          chips: ['REACT', 'FIREBASE AUTH', 'FIRESTORE', '管理画面', '24時間予約']
+          role: '02 // SHOPIFY 埋め込みアプリ', title: 'BLUEOCEAN B2B ORDER IMPORTER',
+          copy: '<strong>React Router 7・TypeScript・Prisma・Shopify GraphQL API</strong>製のB2B注文自動取込アプリ。卸売の<strong>Excel・CSV・メール文</strong>を自動解析し、4段階SKU照合でワンクリックで<strong>下書き注文(Draft Order)</strong>を作成。',
+          chips: ['TYPESCRIPT', 'REACT ROUTER 7', 'SHOPIFY GRAPHQL', 'PRISMA', 'SHEETJS']
         },
         {
           role: '03 // テックリード', title: '多国籍 金融・税務エンジン',
@@ -376,10 +376,10 @@
       sub_projects: '急行車内', sub_skills: '夜景高架駅',
       sub_education: '公式PDF証明書', sub_contact: 'ダイレクト連絡',
       code_profile: '第1駅 // エンジニア・ファイル',
-      profile_bio: 'チリ・サンティアゴ在住、<strong>INACAP</strong> 情報工学部 最終学年（2026年12月卒業予定）。Python・SQL最適化・業務自動化・堅牢なバックエンド設計からフルスタック開発まで一貫して構築します。',
+      profile_bio: 'チリ・サンティアゴ在住、<strong>INACAP</strong> 情報工学部 卒業（2026年12月）。Python・SQL最適化・業務自動化・バックエンド設計からフルスタック＆Shopify B2Bアプリまで一貫して構築します。',
       stat1_lbl: '専門領域', stat1_val: 'バックエンド＆自動化', stat1_note: 'Python · SQL · APIs',
-      stat2_lbl: '対応言語', stat2_val: '西語(母語) / 英語(B1)', stat2_note: '技術読解・ビジネス会話',
-      stat3_lbl: '勤務形態', stat3_val: '100% リモート',
+      stat2_lbl: '対応言語', stat2_val: '西語(母語) / 英語(ビジネス)', stat2_note: '国際チーム業務対応',
+      stat3_lbl: '勤務形態', stat3_val: 'リモート / 移住可',
       btn_board_exp: '経歴車両へ乗車 →', btn_view_resume: '履歴書PDFを表示',
       code_exp: '第2駅 // 急行1号車', hdr_exp: '実務経歴', exp_kicker: '企業インターンシップ',
       exp_date: '2026年1月 – 2026年5月', exp_m1: '約90% 自動化', exp_m2: '離脱分析', exp_m3: '処理 -35%',
@@ -401,7 +401,7 @@
       code_skills: '第4駅 // 技術ロードアウト', hdr_skills: 'テクニカルスキル',
       sk1: 'バックエンド＆データ', sk2: 'フロント＆モバイル', sk3: 'クラウド＆DevOps',
       code_edu: '第5駅 // 資格・学歴アーカイブ', hdr_edu: '学歴・公式認定資格',
-      edu_kicker: '学位', edu_degree: '情報工学 学士（Computer Engineering）', edu_date: '2026年12月 卒業予定',
+      edu_kicker: '学位', edu_degree: '情報工学 学士（Computer Engineering）', edu_date: '2026年12月 卒業',
       certs_caption: '各認定カードをクリックすると、このページ内で公式PDFを確認できます',
       c1_t: 'クラウドアーキテクチャ', c2_t: 'フルスタック開発者', c3_t: 'データベース設計・管理', c4_t: 'アジャイルシステム設計', c5_t: 'アプリ開発・OOP', c6_t: 'システム・OS基盤',
       btn_view_pdf: 'PDF表示',
@@ -564,16 +564,11 @@
   }
 
   // ---------------------------------------------------------
-  // 2. First-Entry Motion Graphics Opener
+  // 2. Instant Station Entry (No Blocking Splash Intro)
   // ---------------------------------------------------------
   const hashView = window.location.hash.replace('#', '');
   if (introOpener) {
-    if (hashView) {
-      introOpener.classList.add('done');
-    } else {
-      setTimeout(() => introOpener.classList.add('done'), 1620);
-      window.addEventListener('click', () => introOpener.classList.add('done'), { once: true });
-    }
+    introOpener.classList.add('done');
   }
 
   // ---------------------------------------------------------
@@ -1954,5 +1949,10 @@
     body.classList.remove('mode-title');
     if (appShell) appShell.setAttribute('aria-hidden', 'false');
     switchView(hashView, true);
+  } else {
+    // Land directly on Profile inside the Persona 5 Station (zero friction for recruiters!)
+    body.classList.remove('mode-title');
+    if (appShell) appShell.setAttribute('aria-hidden', 'false');
+    switchView('profile', true);
   }
 })();
