@@ -135,7 +135,7 @@
       btn_view_pdf: 'VIEW PDF',
       code_contact: 'STOP 06 // DIRECT SNS LINE', hdr_contact: 'CONTACT BRUNO',
       sns_out1: 'Leave it to me.',
-      chat1: 'Hey! Looking for a remote Junior / Trainee Software Engineer?',
+      chat1: 'Hey! Looking for a Junior Software Engineer (Remote, Hybrid, or Relocation)?',
       chat2: 'Python, Backend, SQL &amp; Full-Stack &mdash; building clean, automated software from <strong>Santiago, Chile (UTC-3)</strong>.',
       chat3: 'Drop me an email at <strong>brunomaldonado04@gmail.com</strong> &mdash; fast response guaranteed.',
       contact_kicker: 'QUICK ACTIONS', contact_h3: 'CONNECT DIRECTLY',
@@ -146,7 +146,7 @@
       pdf_stamp: 'CONFIDENTIAL // IN-PAGE VIEWER', pdf_download: 'DOWNLOAD PDF', pdf_newtab: 'NEW TAB ↗', pdf_close: 'CLOSE ×',
       aoa_kicker: 'ALL-OUT ATTACK // FINISHER', aoa_headline: 'THE CODE IS CLEAN.', aoa_sub: 'BRUNO MALDONADO · MISSION COMPLETE · CLICK TO CONTINUE',
       hud_resume: 'RESUME (EN)',
-      resume_pdf: 'assets/CV_Bruno_Maldonado_EN.pdf',
+      resume_pdf: 'assets/CV_Bruno_Maldonado_EN.pdf?v=20261231',
       resume_pdf_title: 'RESUME — BRUNO MALDONADO (ENGLISH)',
       cc_slogan: 'TAKE YOUR CODE',
       cc_target: 'Legacy Codebase',
@@ -271,7 +271,7 @@
       btn_view_pdf: 'VER PDF',
       code_contact: 'PARADA 06 // LÍNEA DIRECTA SNS', hdr_contact: 'CONTACTO',
       sns_out1: 'Déjamelo a mí.',
-      chat1: '¡Hola! ¿Buscas un Ingeniero de Software Jr / Trainee 100% remoto?',
+      chat1: '¡Hola! ¿Buscas un Ingeniero de Software Jr / Trainee (Remoto o Híbrido)?',
       chat2: 'Python, Backend, SQL y Full-Stack &mdash; construyendo software limpio y automatizado desde <strong>Santiago, Chile (UTC-3)</strong>.',
       chat3: 'Escríbeme directo a <strong>brunomaldonado04@gmail.com</strong> &mdash; respondo rápido.',
       contact_kicker: 'ACCIONES RÁPIDAS', contact_h3: 'CONECTEMOS',
@@ -282,7 +282,7 @@
       pdf_stamp: 'CONFIDENCIAL // VISOR INTEGRADO', pdf_download: 'DESCARGAR PDF', pdf_newtab: 'NUEVA PESTAÑA ↗', pdf_close: 'CERRAR ×',
       aoa_kicker: 'ALL-OUT ATTACK // REMATE', aoa_headline: 'EL CÓDIGO ESTÁ LIMPIO.', aoa_sub: 'BRUNO MALDONADO · MISIÓN CUMPLIDA · CLIC PARA SEGUIR',
       hud_resume: 'CV (ES)',
-      resume_pdf: 'assets/CV_Bruno_Maldonado_ES.pdf',
+      resume_pdf: 'assets/CV_Bruno_Maldonado_ES.pdf?v=20261231',
       resume_pdf_title: 'CURRÍCULUM — BRUNO MALDONADO (ESPAÑOL)',
       cc_slogan: 'TAKE YOUR CODE',
       cc_target: 'Código Impuro',
@@ -312,8 +312,8 @@
           'También puedes abrir mi CV actualizado en inglés o español desde la barra superior cuando quieras.'
         ],
         contact: [
-          '¡Última parada! Si buscas un desarrollador Jr / Trainee remoto, copia mi correo o escríbeme por LinkedIn.',
-          'Desde Santiago, Chile (UTC-3) — mismo huso horario que EE.UU./América y listo para aportar.'
+          '¡Última parada! Si buscas un desarrollador Jr / Trainee (remoto, híbrido o relocalización), copia mi correo o escríbeme por LinkedIn.',
+          'Desde Santiago, Chile (UTC-3) — listo para sumar valor desde el día uno.'
         ]
       }
     },
@@ -407,7 +407,7 @@
       btn_view_pdf: 'PDF表示',
       code_contact: '終点 // ダイレクト通信', hdr_contact: 'お問い合わせ',
       sns_out1: 'まかせろ',
-      chat1: 'こんにちは！フルリモートのジュニア・ソフトウェアエンジニアをお探しですか？',
+      chat1: 'こんにちは！リモート・海外移住対応のジュニア・ソフトウェアエンジニアをお探しですか？',
       chat2: 'Python・バックエンド・SQL・フルスタック対応 — <strong>チリ・サンティアゴ (UTC-3)</strong> よりクリーンな開発をお届けします。',
       chat3: 'ご連絡は <strong>brunomaldonado04@gmail.com</strong> まで — 迅速に返信します！',
       contact_kicker: 'クイックアクション', contact_h3: 'ダイレクト連絡',
@@ -436,16 +436,16 @@
           '全国規模のSQL最適化によりデータ処理速度を35%高速化しました。'
         ],
         projects: [
-          '本番稼働中のPhantomSW＆美容室24時間予約アプリに加え、多国籍税務基盤・AI栄養アプリ・Pythonアルゴリズム集の5本を掲載しています。',
-          'スクロールして各カードを確認し、PhantomSWの公開サイトも直接チェックできます。'
+          '本番稼働中のPhantomSW SaaS・Shopify向けBlueOcean B2B注文取込アプリに加え、多国籍税務基盤・AI栄養アプリ・アルゴリズム集の5本を掲載しています。',
+          '各タブをクリックして詳細をチェックし、PhantomSWの公開サイトも直接確認できます。'
         ],
         skills: [
-          'Python・Django・Node.js・PostgreSQL・Firebaseを軸に、DockerとJenkins CI/CDで堅実な開発を行います。',
+          'Python・Django・TypeScript・React・Node.js・GraphQL・PostgreSQL・Firebaseを軸に、Docker・Jenkins CI/CD・Linuxで堅実な開発を行います。',
           '流行り言葉より、安定して動くクリーンな設計を大切にしています。'
         ],
         education: [
-          '2026年12月にINACAPを卒業予定です。上のカードをクリックすると、ページを離れずに公式PDF証明書を閲覧できます。',
-          '上部のバーから英語・スペイン語の履歴書PDFもすぐ開けます。'
+          '2026年12月にINACAP情報工学部を卒業しました。上のカードをクリックすると、ページを離れずに公式PDF証明書を閲覧できます。',
+          '上部のバーから最新の英語・スペイン語履歴書PDFもすぐ開けます。'
         ],
         contact: [
           '終点に到着しました！リモート開発の案件や採用のご相談は、メールまたはLinkedInまでお気軽にどうぞ。',
